@@ -1,0 +1,10 @@
+streamlit
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-groq==0.1.4
+validators==0.28.1
+youtube-transcript-api>=1.0.0
+unstructured[html]
+beautifulsoup4
+lxml
+requests
