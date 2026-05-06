@@ -23,7 +23,7 @@ A Streamlit web application that summarizes content from **YouTube videos** or *
 ## 🗂️ Project Structure
 
 ```
-9-Text Summarization/
+langchain-url-summarizer-main/
 │
 ├── app.py                  # Main Streamlit application
 ├── requirements.txt        # Python dependencies
@@ -37,7 +37,7 @@ A Streamlit web application that summarizes content from **YouTube videos** or *
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/RudraChouhan03/langchain-url-summarizer.git
 cd "9-Text Summarization"
 ```
 
